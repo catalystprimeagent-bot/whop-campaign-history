@@ -58,3 +58,4 @@ date,status,campaignCount,note
 2026-12-01,MISSING,,no snapshot exists for this date and one cannot be created after the fact; the directory only ever serves its current state
 2026-12-02,captured,22,
 2026-12-03,captured,30,
+2026-12-04,captured,29,
